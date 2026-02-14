@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>イベントカレンダー｜タイムマシーンカンパニー</title>
+  <meta name="description" content="タイムマシーンカンパニーのフリーマーケット・マルシェ開催スケジュール。東京・埼玉・神奈川の最新イベント日程を確認。">
+  <link rel="canonical" href="https://tmc-dx.org/calendar.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;900&family=Zen+Maru+Gothic:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><div class="header-inner">
+    <a href="index.html" class="logo"><div class="logo-icon"><i class="fas fa-leaf"></i></div><div><span>TMC</span><small>Time Machine Company</small></div></a>
+    <nav class="nav-desktop"><ul><li><a href="index.html">トップ</a></li><li><a href="calendar.html">カレンダー</a></li><li><a href="list.html">会場一覧</a></li><li><a href="about.html">About</a></li><li><a href="qanda.html">Q&A</a></li><li><a href="regulation.html">出店ルール</a></li><li><a href="contact.html" class="nav-cta"><i class="fas fa-paper-plane"></i> お問い合わせ</a></li></ul></nav>
+    <button class="nav-toggle" aria-label="メニュー"><span></span></button>
+  </div></header>
+  <nav class="nav-mobile"><a href="index.html"><i class="fas fa-home"></i> トップ</a><a href="calendar.html"><i class="fas fa-calendar-alt"></i> カレンダー</a><a href="list.html"><i class="fas fa-map-marked-alt"></i> 会場一覧</a><a href="about.html"><i class="fas fa-heart"></i> About</a><a href="qanda.html"><i class="fas fa-question-circle"></i> Q&A</a><a href="regulation.html"><i class="fas fa-book"></i> 出店ルール</a><a href="contact.html" class="nav-cta-mobile"><i class="fas fa-paper-plane"></i> お問い合わせ</a></nav>
+  <div class="nav-overlay"></div>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>イベントカレンダー</h1>
+      <p>フリマ・マルシェの開催スケジュールをチェック</p>
+      <div class="breadcrumb"><a href="index.html">トップ</a><span>/</span><span>カレンダー</span></div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="calendar-container reveal">
+        <div class="calendar-month-nav">
+          <button id="prev-month" aria-label="前月"><i class="fas fa-chevron-left"></i></button>
+          <h3 id="calendar-month-label"></h3>
+          <button id="next-month" aria-label="翌月"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="calendar-grid-wrapper">
+          <div class="calendar-header-row"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div>
+          <div class="calendar-body" id="calendar-body"></div>
+        </div>
+      </div>
+
+      <div class="notice-bar mt-48 reveal">
+        <div class="notice-icon"><i class="fas fa-cloud-sun"></i></div>
+        <p>天候により中止の場合あり。当日朝7:00に<a href="https://fleama.exblog.jp/" target="_blank" rel="noopener">開催確認ページ</a>をご確認ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--c-bg-2);">
+    <div class="container">
+      <div class="stitle reveal"><p class="tag"><i class="fas fa-list"></i> Upcoming</p><h2>今後の<em>イベント</em></h2></div>
+      <div class="events-grid">
+        <article class="event-card reveal"><div class="event-card-img"><img src="https://www.genspark.ai/api/files/s/BpOQf9p3?cache_control=3600" alt="ママ・マルシェ" loading="lazy"><span class="event-card-date">02.14 SAT</span></div><div class="event-card-body"><h3>烏山区民センター『ママ・マルシェ』</h3><div class="event-card-meta"><span><i class="fas fa-map-marker-alt"></i> 世田谷区</span><span><i class="fas fa-clock"></i> 10:00–15:00</span></div></div></article>
+        <article class="event-card reveal"><div class="event-card-img"><img src="https://www.genspark.ai/api/files/s/Asx6cKpF?cache_control=3600" alt="フリマ" loading="lazy"><span class="event-card-date">02.15 SUN</span></div><div class="event-card-body"><h3>世田谷公園フリーマーケット</h3><div class="event-card-meta"><span><i class="fas fa-map-marker-alt"></i> 世田谷区</span><span><i class="fas fa-clock"></i> 9:00–15:00</span></div></div></article>
+        <article class="event-card reveal"><div class="event-card-img"><img src="https://www.genspark.ai/api/files/s/ABlRwQhX?cache_control=3600" alt="ハンドメイド" loading="lazy"><span class="event-card-date">02.21 SAT</span></div><div class="event-card-body"><h3>南大沢駅前ハンドメイドマーケット</h3><div class="event-card-meta"><span><i class="fas fa-map-marker-alt"></i> 八王子市</span><span><i class="fas fa-clock"></i> 10:00–16:00</span></div></div></article>
+        <article class="event-card reveal"><div class="event-card-body"><h3>駒沢オリンピック公園フリマ</h3><div class="event-card-meta"><span><i class="fas fa-calendar"></i> 2/22 (日)</span><span><i class="fas fa-map-marker-alt"></i> 世田谷区</span></div><div class="event-card-tags"><span class="tag tag-green">フリマ</span></div></div></article>
+        <article class="event-card reveal"><div class="event-card-body"><h3>光が丘公園キッズフリマ</h3><div class="event-card-meta"><span><i class="fas fa-calendar"></i> 2/28 (土)</span><span><i class="fas fa-map-marker-alt"></i> 練馬区</span></div><div class="event-card-tags"><span class="tag tag-pink">キッズフリマ</span></div></div></article>
+        <article class="event-card reveal"><div class="event-card-body"><h3>新宿中央公園フリーマーケット</h3><div class="event-card-meta"><span><i class="fas fa-calendar"></i> 3/1 (日)</span><span><i class="fas fa-map-marker-alt"></i> 新宿区</span></div><div class="event-card-tags"><span class="tag tag-green">フリマ</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container"><h2 class="reveal">出店予約を受付中！</h2><p class="reveal">各会場の出店受付状況は随時更新。お早めに！</p><div class="cta-buttons reveal"><a href="regulation.html" class="btn btn-cta-accent btn-lg"><i class="fas fa-book-open"></i> 出店ルール</a><a href="contact.html" class="btn btn-cta-ghost btn-lg"><i class="fas fa-envelope"></i> お問い合わせ</a></div></div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div><div class="footer-logo"><div class="logo-icon"><i class="fas fa-leaf"></i></div> タイムマシーンカンパニー</div><p>東京・埼玉・神奈川でフリマ・マルシェを企画・運営</p></div><div><h4>メニュー</h4><div class="footer-links"><a href="index.html">トップ</a><a href="calendar.html">カレンダー</a><a href="list.html">会場一覧</a><a href="contact.html">お問い合わせ</a></div></div><div><h4>リンク</h4><div class="footer-links"><a href="https://tmc-dx.com" target="_blank" rel="noopener">カンパニーサイト</a><a href="https://tmc-dx.art" target="_blank" rel="noopener">ハンドメイドサイト</a><a href="https://instagram.com/tmc09040003300/" target="_blank" rel="noopener">Instagram</a></div></div></div><div class="footer-bottom">© 1999–2026 Time Machine Company.</div></div></footer>
+  <a href="https://line.naver.jp/ti/p/@tmc09040003300" target="_blank" rel="noopener" class="line-float"><i class="fab fa-line"></i> 友だち追加</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

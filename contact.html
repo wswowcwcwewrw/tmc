@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ｜タイムマシーンカンパニー</title>
+  <meta name="description" content="タイムマシーンカンパニーへのお問い合わせ。出店予約・イベントに関するご質問はこちらから。">
+  <link rel="canonical" href="https://tmc-dx.org/contact.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;900&family=Zen+Maru+Gothic:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><div class="header-inner"><a href="index.html" class="logo"><div class="logo-icon"><i class="fas fa-leaf"></i></div><div><span>TMC</span><small>Time Machine Company</small></div></a><nav class="nav-desktop"><ul><li><a href="index.html">トップ</a></li><li><a href="calendar.html">カレンダー</a></li><li><a href="list.html">会場一覧</a></li><li><a href="about.html">About</a></li><li><a href="qanda.html">Q&A</a></li><li><a href="regulation.html">出店ルール</a></li><li><a href="contact.html" class="nav-cta"><i class="fas fa-paper-plane"></i> お問い合わせ</a></li></ul></nav><button class="nav-toggle" aria-label="メニュー"><span></span></button></div></header>
+  <nav class="nav-mobile"><a href="index.html"><i class="fas fa-home"></i> トップ</a><a href="calendar.html"><i class="fas fa-calendar-alt"></i> カレンダー</a><a href="list.html"><i class="fas fa-map-marked-alt"></i> 会場一覧</a><a href="about.html"><i class="fas fa-heart"></i> About</a><a href="qanda.html"><i class="fas fa-question-circle"></i> Q&A</a><a href="regulation.html"><i class="fas fa-book"></i> 出店ルール</a><a href="contact.html" class="nav-cta-mobile"><i class="fas fa-paper-plane"></i> お問い合わせ</a></nav>
+  <div class="nav-overlay"></div>
+
+  <div class="page-header"><div class="container"><h1>お問い合わせ</h1><p>出店予約・ご質問はお気軽にどうぞ</p><div class="breadcrumb"><a href="index.html">トップ</a><span>/</span><span>お問い合わせ</span></div></div></div>
+
+  <!-- Quick Contact -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid reveal">
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+          <div class="contact-card-body">
+            <h4>電話（自動音声）</h4>
+            <p><a href="tel:05031964460" style="font-size:1.1rem;">050-3196-4460</a></p>
+            <p style="font-size:0.72rem;color:var(--c-text-3);margin-top:4px;">水〜日曜日</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-mobile-screen-button"></i></div>
+          <div class="contact-card-body">
+            <h4>当日専用</h4>
+            <p><a href="tel:09040003300" style="font-size:1.1rem;">090-4000-3300</a></p>
+            <p style="font-size:0.72rem;color:var(--c-text-3);margin-top:4px;">イベント開催日のみ</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-card-body">
+            <h4>メール</h4>
+            <p><a href="mailto:info@tmc-dx.com">info@tmc-dx.com</a></p>
+            <p style="font-size:0.72rem;color:var(--c-text-3);margin-top:4px;">24時間受付</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fab fa-line"></i></div>
+          <div class="contact-card-body">
+            <h4>LINE</h4>
+            <p><a href="https://line.naver.jp/ti/p/@tmc09040003300" target="_blank" rel="noopener">@tmc09040003300</a></p>
+            <p style="font-size:0.72rem;color:var(--c-text-3);margin-top:4px;">割引クーポン配布中</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section" style="background:var(--c-bg-2);">
+    <div class="container">
+      <div class="stitle center reveal"><p class="tag"><i class="fas fa-paper-plane"></i> Form</p><h2>フォームで<em>お問い合わせ</em></h2></div>
+
+      <div class="contact-form-wrapper reveal">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">お名前 <span class="required">必須</span></label>
+            <input type="text" id="name" placeholder="例：山田太郎" required>
+          </div>
+          <div class="form-group">
+            <label for="email">メールアドレス <span class="required">必須</span></label>
+            <input type="email" id="email" placeholder="例：info@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">電話番号</label>
+            <input type="tel" id="phone" placeholder="例：090-1234-5678">
+          </div>
+          <div class="form-group">
+            <label for="category">お問い合わせ種別</label>
+            <select id="category">
+              <option value="">選択してください</option>
+              <option value="出店予約">出店予約</option>
+              <option value="出店に関する質問">出店に関する質問</option>
+              <option value="イベントについて">イベントについて</option>
+              <option value="取材・タイアップ">取材・タイアップ</option>
+              <option value="その他">その他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+            <textarea id="message" placeholder="お問い合わせ内容をご記入ください" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-accent btn-lg"><i class="fas fa-paper-plane"></i> 送信する</button>
+          </div>
+        </form>
+      </div>
+
+      <p class="text-center mt-32 reveal" style="font-size:0.8rem;color:var(--c-text-3);">
+        ※ 通常2〜3営業日以内にご返信いたします。<br>
+        ※ @tmc-dx.com からのメールを受信できるよう設定をお願いします。
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div><div class="footer-logo"><div class="logo-icon"><i class="fas fa-leaf"></i></div> タイムマシーンカンパニー</div><p>東京・埼玉・神奈川でフリマ・マルシェを企画・運営</p></div><div><h4>メニュー</h4><div class="footer-links"><a href="index.html">トップ</a><a href="calendar.html">カレンダー</a><a href="list.html">会場一覧</a><a href="contact.html">お問い合わせ</a></div></div><div><h4>リンク</h4><div class="footer-links"><a href="https://tmc-dx.com" target="_blank" rel="noopener">カンパニーサイト</a><a href="https://tmc-dx.art" target="_blank" rel="noopener">ハンドメイドサイト</a><a href="https://instagram.com/tmc09040003300/" target="_blank" rel="noopener">Instagram</a></div></div></div><div class="footer-bottom">© 1999–2026 Time Machine Company.</div></div></footer>
+  <a href="https://line.naver.jp/ti/p/@tmc09040003300" target="_blank" rel="noopener" class="line-float"><i class="fab fa-line"></i> 友だち追加</a>
+  <script src="js/main.js"></script>
+</body>
+</html>
